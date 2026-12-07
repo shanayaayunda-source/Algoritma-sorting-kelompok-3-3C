@@ -34,24 +34,19 @@ Angka waktu dan memori pada laporan ini disalin dari keluaran program yang terli
 
 Tabel berikut disusun berdasarkan hasil pengujian yang telah dilakukan.
 
------------------------------------------------------------------------
-       | Ukuran Data | Bubble Sort (ms) | Selection Sort (ms) | Insertion Sort (ms)
-       |-------------| -----------------| --------------------| -------------------|
-       |     100    |      0,040000    |      0,027000       |   0,014000 |
-            150     |      0,074000    |      0,055000       |  0,025000  |
+| Ukuran Data | Bubble Sort (ms) | Selection Sort (ms) | Insertion Sort (ms) |
+|-------------|------------------|---------------------|---------------------|
+| 100         | 0,040000         | 0,027000            | 0,014000            |
+| 150         | 0,074000         | 0,055000            | 0,025000            |
 
 ### 4.2 Hasil penggunaan Memori
 
 Penggunaan memori yang ditampilkan oleh program untuk setiap algoritma adalah sebagai berikut.
 
------------------------------------------------------------------------
-        Ukuran Data       Bubble Sort    Selection Sort    Insertion Sort
-                        	(Byte)            (Byte)            (Byte)
-  ----------------- ----------------- ----------------- -----------------
-                100               400               400               400
-
-                150               600               600               600
-  -----------------------------------------------------------------------
+| Ukuran Data | Bubble Sort Byte | Selection Sort Byte | Insertion Sort Byte |
+|-------------|------------------|---------------------|---------------------|
+| 100         | 400              | 400                 | 400                 |
+| 150         | 600              | 600                 | 600                 |
 
 	Berdasarkan keluaran program, penggunaan memori pada ketiga algoritma sama untuk ukuran data yang sama. Pada 100 elemen, memori yang ditampilkan sebesar 400 Byte, sedangkan pada 150 elemen sebesar 600 Byte. (grafik?masukin?)
 
