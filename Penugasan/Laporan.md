@@ -35,11 +35,10 @@ Angka waktu dan memori pada laporan ini disalin dari keluaran program yang terli
 Tabel berikut disusun berdasarkan hasil pengujian yang telah dilakukan.
 
 -----------------------------------------------------------------------
-        Ukuran Data | Bubble Sort (ms) | Selection Sort (ms)  Insertion Sort (ms)
-  ----------------- ------------------- ---------------------- -------------------
-            100   	|      0,040000          0,027000          0,014000
-            150 	|      0,074000          0,055000          0,025000
-  ------------------------------------------------------------------------------
+       | Ukuran Data | Bubble Sort (ms) | Selection Sort (ms) | Insertion Sort (ms)
+       |-------------| -----------------| --------------------| -------------------|
+       |     100    |      0,040000    |      0,027000       |   0,014000 |
+            150     |      0,074000    |      0,055000       |  0,025000  |
 
 ### 4.2 Hasil penggunaan Memori
 
