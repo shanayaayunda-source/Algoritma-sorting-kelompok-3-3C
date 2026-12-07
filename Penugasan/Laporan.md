@@ -48,10 +48,10 @@ Penggunaan memori yang ditampilkan oleh program untuk setiap algoritma adalah se
 | 100         | 400              | 400                 | 400                 |
 | 150         | 600              | 600                 | 600                 |
 
-	Berdasarkan keluaran program, penggunaan memori pada ketiga algoritma sama untuk ukuran data yang sama. Pada 100 elemen, memori yang ditampilkan sebesar 400 Byte, sedangkan pada 150 elemen sebesar 600 Byte. (grafik?masukin?)
+	Berdasarkan keluaran program, penggunaan memori pada ketiga algoritma sama untuk ukuran data yang sama. Pada 100 elemen, memori yang ditampilkan sebesar 400 Byte, sedangkan pada 150 elemen sebesar 600 Byte. 
 
 ### 4.3 Hasil Pengurutan Data
-Berdasarkan keluaran terminal pada foto, ketiga algoritma berhasil mengurutkan data dari angka terkecil hingga terbesar. Pada pengujian 100 angka, hasilnya tersusun  1 sampai 100. Pada pengujian 150 angka, hasilnya tersusun 1 samapai 150. Dapat disimpulkan, ketiga algoritma menghasilkan urutan akhir yang benar  pada kedua ukuran data tersebut.  
+Berdasarkan keluaran terminal pada foto, ketiga algoritma berhasil mengurutkan data dari angka terkecil hingga terbesar. Pada pengujian 100 angka, hasilnya tersusun  1 sampai 100. Pada pengujian 150 angka, hasilnya tersusun 1 sampai 150. Dapat disimpulkan, ketiga algoritma menghasilkan urutan akhir yang benar  pada kedua ukuran data tersebut.  
 
 ## 5. Analisis dan Pembahasan
 
