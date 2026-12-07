@@ -3,12 +3,12 @@
 
 
 **Kelas 3C Kelompok 3:**
-Naura Poppy Kirana (1251170023)
-Alisa Andini Berliana FItri (1251170082)
-Shanaya Maudy Ayunda (1251170085)
-Mutia Irzaini Rahma (1251170095)
-Shalwa Hilma (1251170146)
-Naura Tsabita (1251170154)
+- Naura Poppy Kirana (1251170023)
+- Alisa Andini Berliana FItri (1251170082)
+- Shanaya Maudy Ayunda (1251170085)
+- Mutia Irzaini Rahma (1251170095)
+- Shalwa Hilma (1251170146)
+- Naura Tsabita (1251170154)
 
 ## 1. Pendahuluan
 Sorting merupakan proses mengurutkan data berdasarkan urutan tertentu, misalnya dari nilai terkecil hingga terbesar. Setiap algoritma sorting memiliki cara kerja dan tingkat efisiensi yang berbeda. Pengujian ini dilakukan untuk membandingkan Bubble Sort, Selection Sort, dan Insertion Sort serta mengetahui perbedaan kinerja berdasarkan waktu eksekusi, jumlah perbandingan, dan jumlah perpindahan data.
@@ -35,13 +35,11 @@ Angka waktu dan memori pada laporan ini disalin dari keluaran program yang terli
 Tabel berikut disusun berdasarkan hasil pengujian yang telah dilakukan.
 
 -----------------------------------------------------------------------
-        Ukuran Data  Bubble Sort (ms)    Selection Sort    Insertion Sort
-                                                   (ms)              (ms)
-  ----------------- ----------------- ----------------- -----------------
-                100          0,040000          0,027000          0,014000
-
-                150          0,074000          0,055000          0,025000
-  -----------------------------------------------------------------------
+        Ukuran Data | Bubble Sort (ms) | Selection Sort (ms)  Insertion Sort (ms)
+  ----------------- ------------------- ---------------------- -------------------
+            100   	|      0,040000          0,027000          0,014000
+            150 	|      0,074000          0,055000          0,025000
+  ------------------------------------------------------------------------------
 
 ### 4.2 Hasil penggunaan Memori
 
@@ -49,7 +47,7 @@ Penggunaan memori yang ditampilkan oleh program untuk setiap algoritma adalah se
 
 -----------------------------------------------------------------------
         Ukuran Data       Bubble Sort    Selection Sort    Insertion Sort
-                               (Byte)            (Byte)            (Byte)
+                        	(Byte)            (Byte)            (Byte)
   ----------------- ----------------- ----------------- -----------------
                 100               400               400               400
 
